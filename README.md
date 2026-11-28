@@ -1,6 +1,6 @@
 # LAHI AI Mobile — 0.4.1
 
-Local Adaptive Hybrid Intelligence. Projet créé et dirigé par Hicham Lachgar, avec assistance IA. © 2026 Hicham Lachgar pour ses contributions originales. Code sous licence MIT ; voir `LICENSE` et `NOTICE.md`.
+Local Adaptive Hybrid Intelligence. Hicham Lachgar · Founder & Product Architect. Developed with AI assistance. © 2026 Hicham Lachgar pour ses contributions originales. Code sous licence MIT ; voir `LICENSE` et `NOTICE.md`.
 
 ## Installation
 
@@ -13,12 +13,12 @@ Local Adaptive Hybrid Intelligence. Projet créé et dirigé par Hicham Lachgar,
 ## Développement
 
 ```sh
-npm install
+npm ci
 node --test tests/*.test.js
 npm run build
 ```
 
-Servir `dist` via HTTPS ou localhost. Conserver le fichier `package-lock.json` produit après installation. Les dépendances directes sont fixées dans `package.json` ; les licences des dépendances et modèles tiers restent applicables.
+Servir `dist` via HTTPS ou localhost. Le fichier `package-lock.json` fixe les versions transitives. Les dépendances directes sont fixées dans `package.json` ; les licences des dépendances et modèles tiers restent applicables.
 
 | Fichier | Rôle |
 |---|---|
@@ -40,3 +40,5 @@ AUTO sélectionne une ou plusieurs étapes par règles lexicales. RAPIDE, EXPERT
 - Historique et préférence adulte stockés localement ; effacer les données sur un appareil partagé. Ne pas publier les conversations, secrets ou données professionnelles.
 - Les domaines sont des profils de génération, pas des expertises certifiées. Ne pas utiliser le prototype comme unique source en situation médicale, technique ou d’urgence.
 - Projet source, pas un APK/IPA. Compilation complète, inférence réelle, persistance du cache et compatibilité iOS/Android à valider.
+
+Sur iOS, ouvrir dans Safari puis Partager → Sur l’écran d’accueil. Sur Android, ouvrir dans Chrome puis Menu → Installer l’application ou Ajouter à l’écran d’accueil. Ouvrir ensuite l’icône et charger le modèle depuis cette session.
