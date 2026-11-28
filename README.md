@@ -1,0 +1,42 @@
+# LAHI AI Mobile — 0.4.1
+
+Local Adaptive Hybrid Intelligence. Projet créé et dirigé par Hicham Lachgar, avec assistance IA. © 2026 Hicham Lachgar pour ses contributions originales. Code sous licence MIT ; voir `LICENSE` et `NOTICE.md`.
+
+## Installation
+
+1. Déposer les sources à la racine du dépôt GitHub public, avec `.github/workflows/pages.yml`.
+2. Dans Settings > Pages, choisir GitHub Actions. Dans Actions, exécuter « Build and deploy LAHI AI Mobile » sur `main` et vérifier le succès du déploiement.
+3. Ouvrir l’adresse HTTPS publiée dans Safari (iOS 26+ compatible WebGPU) ou Chrome Android compatible. Ajouter à l’écran d’accueil et ouvrir depuis l’icône.
+4. Charger un petit modèle compatible, tester la conversation, l’arrêt et la libération de la mémoire. Préparer les modèles supplémentaires avant utilisation hors ligne.
+5. Fermer l’application, couper Wi-Fi et données mobiles, rouvrir et poser une nouvelle question. Le cache peut être évincé ; ne considérer le mode hors ligne comme validé qu’après ce test.
+
+## Développement
+
+```sh
+npm install
+node --test tests/*.test.js
+npm run build
+```
+
+Servir `dist` via HTTPS ou localhost. Conserver le fichier `package-lock.json` produit après installation. Les dépendances directes sont fixées dans `package.json` ; les licences des dépendances et modèles tiers restent applicables.
+
+| Fichier | Rôle |
+|---|---|
+| `src/app.js` | Interface, moteur WebLLM, historique, chargement |
+| `src/router.js` | Classification, routage et consortium |
+| `src/quick.js` | Réponses intégrées sans inférence |
+| `src/adult.js` | Préférence adulte locale, révocable et autodéclarée |
+| `public/` | Interface, ressources et service worker |
+| `tests/` | Tests unitaires |
+
+## Fonctionnement
+
+AUTO sélectionne une ou plusieurs étapes par règles lexicales. RAPIDE, EXPERT, CONSORTIUM et MANUEL restent accessibles. Les modèles distincts sont chargés successivement ; le dernier reste en mémoire jusqu’au déchargement. Le consortium réduit ses étapes si nécessaire et le signale. Les modèles non préparés demandent confirmation. La charte privilégie les faits, la neutralité, la précision et l’aveu des incertitudes. Le mode adulte ne vérifie pas l’âge. Les réponses intégrées sont signalées comme telles.
+
+## Limites et confidentialité
+
+- WebLLM/WebGPU : premier téléchargement Internet requis ; poids MLC non inclus. Aucun serveur d’inférence ni clé API requis pour le moteur local. Les modèles GGUF de PocketPal et archives Kiwix ne sont pas directement intégrés.
+- Aucun quota commercial de messages ; contexte et génération limités par le moteur et le matériel. L’arrêt peut attendre la fin d’un chargement. La rapidité, l’exactitude et la conservation du cache ne sont pas garanties.
+- Historique et préférence adulte stockés localement ; effacer les données sur un appareil partagé. Ne pas publier les conversations, secrets ou données professionnelles.
+- Les domaines sont des profils de génération, pas des expertises certifiées. Ne pas utiliser le prototype comme unique source en situation médicale, technique ou d’urgence.
+- Projet source, pas un APK/IPA. Compilation complète, inférence réelle, persistance du cache et compatibilité iOS/Android à valider.
