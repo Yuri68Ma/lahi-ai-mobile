@@ -46,3 +46,7 @@ Sur iOS, ouvrir dans Safari puis Partager → Sur l’écran d’accueil. Sur An
 ## Survival & Human Knowledge (expérimental)
 
 Ouvrir « Bibliothèque et hors ligne » puis le module Survival. Catalogue des 14 sources, import local de documents et médias (100 Mio par fichier), transfert manuel d'un extrait vers le champ de conversation. Les archives ZIM restent externes et nécessitent Kiwix. Aucun téléchargement automatique des bibliothèques, aucune indexation RAG ou analyse multimodale. Les licences des contenus restent applicables. Tester la persistance du stockage et le mode avion sur l'appareil après déploiement.
+
+## Knowledge expansion
+
+La bibliothèque contient une recherche lexicale locale (`public/knowledge-search.js`) sur les 15 fiches et les fichiers TXT/MD/CSV importés. Sélectionner un résultat puis transférer l’extrait à la conversation. `public/knowledge-guide.html` fournit les liens d’acquisition, trois dessins cotés illustratifs et une procédure de validation. Ces deux ressources sont précachées. PDF, ZIM et médias ne sont pas indexés par la PWA ; aucun corpus complet n'est téléchargé automatiquement. Tester sur appareil en mode avion après déploiement.
