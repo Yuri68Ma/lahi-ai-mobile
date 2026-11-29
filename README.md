@@ -42,3 +42,7 @@ AUTO sélectionne une ou plusieurs étapes par règles lexicales. RAPIDE, EXPERT
 - Projet source, pas un APK/IPA. Compilation complète, inférence réelle, persistance du cache et compatibilité iOS/Android à valider.
 
 Sur iOS, ouvrir dans Safari puis Partager → Sur l’écran d’accueil. Sur Android, ouvrir dans Chrome puis Menu → Installer l’application ou Ajouter à l’écran d’accueil. Ouvrir ensuite l’icône et charger le modèle depuis cette session.
+
+## Survival & Human Knowledge (expérimental)
+
+Ouvrir « Bibliothèque et hors ligne » puis le module Survival. Catalogue des 14 sources, import local de documents et médias (100 Mio par fichier), transfert manuel d'un extrait vers le champ de conversation. Les archives ZIM restent externes et nécessitent Kiwix. Aucun téléchargement automatique des bibliothèques, aucune indexation RAG ou analyse multimodale. Les licences des contenus restent applicables. Tester la persistance du stockage et le mode avion sur l'appareil après déploiement.
