@@ -1,6 +1,6 @@
 /* LAHI AI — © 2026 Hicham Lachgar. SPDX-License-Identifier: MIT */
-const CACHE='lahi-mobile-shell-v4.1-power-1';
-const FILES=['./','./index.html','./survival.html','./survival-workshop.html','./lahi-power.html','./app.js','./style.css','./manifest.webmanifest','./logo.jpg','./icon-180.png','./icon-192.png','./icon-512.png','./NOTICE.md','./LICENSE.txt','./THIRD-PARTY.txt'];
+const CACHE='lahi-mobile-shell-v4.1-knowledge-1';
+const FILES=['./','./index.html','./survival.html','./survival-workshop.html','./lahi-power.html','./knowledge-guide.html','./knowledge-search.js','./app.js','./style.css','./manifest.webmanifest','./logo.jpg','./icon-180.png','./icon-192.png','./icon-512.png','./NOTICE.md','./LICENSE.txt','./THIRD-PARTY.txt'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('lahi-mobile-shell-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
 const allowed=new Set(FILES.map(f=>new URL(f,self.registration.scope).href));
